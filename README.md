@@ -1,7 +1,7 @@
 # Advent of Code 2026
 - Feel free to use this solution for your own purposes.
 
-> Change the input file for your desired day in the right folder
+> Insert `input.txt` file for your desired day in the right folder
 
 - [x] 2/2 Day 01 solution
 - [ ] 0/2 Day 02 solution
