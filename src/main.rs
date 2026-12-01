@@ -2,7 +2,9 @@ use std::{env, io};
 use tokio::net::TcpListener;
 use tracing::info;
 use tracing_subscriber::{EnvFilter, fmt};
-mod day_01;
+
+mod days;
+use days::*;
 
 #[dotenvy::load]
 #[tokio::main]

@@ -1,7 +1,7 @@
 use std::fs;
 
 pub fn find_appearances() {
-    let file: String = fs::read_to_string(r#"./src/day_01/input.txt"#).unwrap();
+    let file: String = fs::read_to_string(r#"./src/days/day_01/input.txt"#).unwrap();
     let mut collection: Vec<u16> = file
         .lines()
         .map(|value| value.trim().parse::<u16>().unwrap())
