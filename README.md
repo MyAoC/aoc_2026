@@ -15,19 +15,6 @@
 - [ ] 0/2 Day 10 solution
 - [ ] 0/2 Day 11 solution
 - [ ] 0/2 Day 12 solution
-- [ ] 0/2 Day 13 solution
-- [ ] 0/2 Day 14 solution
-- [ ] 0/2 Day 15 solution
-- [ ] 0/2 Day 16 solution
-- [ ] 0/2 Day 17 solution
-- [ ] 0/2 Day 18 solution
-- [ ] 0/2 Day 19 solution
-- [ ] 0/2 Day 20 solution
-- [ ] 0/2 Day 21 solution
-- [ ] 0/2 Day 22 solution
-- [ ] 0/2 Day 23 solution
-- [ ] 0/2 Day 24 solution
-- [ ] 0/2 Day 25 solution
 
 ## Day 01 solution description
  - `sort_unstable()` to sort numbers high to low 
