@@ -4,3 +4,13 @@ version = "0.1.0"
 edition = "2024"
 
 [dependencies]
+axum = "0.8.9"
+dotenvy = {
+    git = "https://github.com/allan2/dotenvy",
+    features = ["macros"]
+}
+serde = "1.0.229"
+tokio = {version = "1.54.1", features = ["full"]}
+tower = "0.5.3"
+tracing = "0.1"
+tracing-subscriber = { version = "0.3", features = ["env-filter"] }
