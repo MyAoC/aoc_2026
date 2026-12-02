@@ -4,7 +4,7 @@
 > Insert `input.txt` file for your desired day in the right folder
 
 - [x] 2/2 Day 01 solution
-- [x] 0/2 Day 02 solution
+- [x] 2/2 Day 02 solution
 - [ ] 0/2 Day 03 solution
 - [ ] 0/2 Day 04 solution
 - [ ] 0/2 Day 05 solution
