@@ -4,7 +4,7 @@
 > Insert `input.txt` file for your desired day in the right folder
 
 - [x] 2/2 Day 01 solution
-- [ ] 0/2 Day 02 solution
+- [x] 0/2 Day 02 solution
 - [ ] 0/2 Day 03 solution
 - [ ] 0/2 Day 04 solution
 - [ ] 0/2 Day 05 solution
@@ -23,3 +23,12 @@
  - flatten the sorted groups to one array
  - get first 3 values multiply each by other
  - get last 3 values multiply each by other
+
+ 
+## Day 02 solution description
+ - Defined an array of those 6 chars
+ - The distance between those chars was calculated based on distance of those item in the array
+ - For the 2nd task, there was created a second array, with the longest possible way.
+ - Vector of characters was sorted with `sort_by_key()` based on this new array.
+ - Then again calculated the distance based on the previous array.
+ - If you want to use this solution, add your starting poin on the begining (r)

@@ -10,6 +10,7 @@ use days::*;
 #[tokio::main]
 async fn main() -> io::Result<()> {
     day_01::solution::find_appearances();
+    day_02::solution::distance_calc();
 
     fmt()
         .with_env_filter(
